@@ -1,0 +1,76 @@
+body {
+  background: radial-gradient(circle at top, #1a0f1f, #0a0410);
+  color: #f8e1ff;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  padding: 30px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #d7b5ff;
+  font-style: italic;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px 0;
+  perspective: 1000px; /* 3D dönüş için */
+}
+
+.card {
+  width: 100px;
+  height: 160px;
+  background: #2e1844;
+  border: 2px solid #c58fff;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transform: rotateY(180deg) translateY(-50px); /* başlangıçta yukarıda ve ters */
+  opacity: 0;
+  transition: transform 0.8s ease, opacity 0.8s ease;
+}
+
+.card.show {
+  transform: rotateY(0) translateY(0);
+  opacity: 1;
+}
+
+.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+button {
+  background: #a364ff;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #c58fff;
+}
+
+.result {
+  margin-top: 30px;
+  font-size: 1.1rem;
+}
